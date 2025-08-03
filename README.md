@@ -183,14 +183,7 @@ susi/
 3. Update `MIME_TYPES` in `frontend/src/components/FileUpload.tsx`
 4. Add preview logic in `FileViewer.tsx` if needed
 
-## Contributing
+## Screenshots
 
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests if applicable
-5. Submit a pull request
-
-## License
-
-This project is licensed under the MIT License.
+| ![alt text](image.png) | ![alt text](image-1.png) | ![alt text](image-2.png)               |
+|----------------|-------------------|--------------------|
